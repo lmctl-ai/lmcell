@@ -6,6 +6,8 @@ Agent-based cell biology in one command: tumours that starve, wounds that close,
 [![Latest release](https://img.shields.io/github/v/release/lmctl-ai/lmcell?label=release)](https://github.com/lmctl-ai/lmcell/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+**Documentation:** [lmctl.com/tools/lmcell](https://www.lmctl.com/tools/lmcell/) · [skill](https://www.lmctl.com/tools/lmcell/skill.html) · [guide](https://www.lmctl.com/tools/lmcell/guide.html) · [reference](https://www.lmctl.com/tools/lmcell/reference.html)
+
 ### Tumours and therapy
 
 | Starving tumour: dead core, live rim | The same tumour, path-traced | Drugs stop a few cell layers from the vessel |
