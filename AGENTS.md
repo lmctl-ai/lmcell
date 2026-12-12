@@ -2,6 +2,14 @@
 
 lmcell is a static lmscript `_dsl_` host for agent-based cell and tissue simulation (C++, CMake): division, migration, signals, drug penetration, with results drawn by lmplot.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmcell
+depends_on: lmctl-ai/.github, lmctl-ai/lmcode-cpp, lmctl-ai/lmplot
+dependents: lmctl-ai/lmgallery
+```
+
 Start at [durable-memory/index.md](durable-memory/index.md). It covers purpose, libraries and licenses, schema, numerics, build/run/test, CI, examples and open items.
 
 ## Quick commands
